@@ -9,9 +9,9 @@ import SwiftUI
 
 @main
 struct OhAlgoritmoApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+  var body: some Scene {
+    WindowGroup {
+      MainView()
     }
+  }
 }
